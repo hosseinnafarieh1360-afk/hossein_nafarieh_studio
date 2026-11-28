@@ -2,7 +2,7 @@ backend:
   name: github
   repo: hosseinnafarieh1360-afk/hossein_nafarieh_studio
   branch: main
-  base_url: https://workers.dev
+  base_url: https://weathered-cherry-d52f.hossein-nafarieh1360.workers.dev
   site_url: https://tahernafarieh.ir
 
 media_folder: "assets/images"
