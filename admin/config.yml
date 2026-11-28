@@ -1,0 +1,25 @@
+backend:
+  name: github
+  repo: YOUR-USERNAME/YOUR-REPO   # مثال: hossein/nafarieh-site
+  branch: main
+  # برای ورود روی GitHub Pages به یک OAuth proxy نیاز است؛ راهنما در README.md
+  # base_url: https://YOUR-OAUTH-PROXY.example.com
+site_url: https://YOUR-USERNAME.github.io/YOUR-REPO
+display_url: https://YOUR-USERNAME.github.io/YOUR-REPO
+locale: fa
+media_folder: assets/img/uploads
+public_folder: /assets/img/uploads
+collections:
+  - name: blog
+    label: مقالات وبلاگ
+    label_singular: مقاله
+    folder: content/blog
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    extension: md
+    format: frontmatter
+    fields:
+      - {label: عنوان, name: title, widget: string}
+      - {label: تاریخ انتشار, name: date, widget: datetime}
+      - {label: خلاصه (برای سئو و کارت وبلاگ), name: description, widget: text}
+      - {label: متن مقاله, name: body, widget: markdown}
